@@ -5,7 +5,7 @@ You're able to return anything you want from your API method: Strings, Lists, Ma
 class BeerAPI {
 
     @GET()
-    Response get() {
+    Response hi() {
         return new Response()
                ..statusCode = 200
                ..body = "Hi!";
