@@ -1,6 +1,6 @@
 Darter is available as a Pub package at [Pub](http://pub.dartlang.org/). All you have to do is add Darter as a dependency in your project. 
 
-First of all, create a new project:
+First of all, create a new project and:
 
 * Create a new directory named **mydarter**.
 * In this directory, create a file named pubspec.yaml and put the code above inside it.
