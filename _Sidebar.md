@@ -1,3 +1,5 @@
+* [[Home]]
+
 * Reference
   * [[Getting Started]]
   * [[How it works]]
@@ -8,3 +10,7 @@
   * [[Media Types]]
   * [[Error Handlers]]
   * [[Interceptors]]
+
+* Project
+  * [[Roadmap]]
+  * [[Architecture]]
