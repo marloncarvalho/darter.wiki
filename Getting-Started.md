@@ -42,5 +42,6 @@ main() {
 }
 ```
 
+We've just created our first API using Darter. Easy, right? Now we need to run our server and test if everything is going ok. In the command line, just type `dart main.dart`, open your favorite browser, and point it to the address `http://localhost:8080/beers`. You'll see a JSON Array containing two Strings.
 
-Now, in the command line, just type `dart main.dart`. Open your favorite browser and point it to the address `http://localhost:8080/beers`. It's up and running! Now, navigate through our documentation to understand how it works and how to create powerful APIs using advanded features.
+Now that you have our first API up and running, lets make it more interesting. Lets turn it possible to create, update, list, get and delete beers!
