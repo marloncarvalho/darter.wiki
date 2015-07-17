@@ -14,7 +14,7 @@ class BeerAPI {
 
 We define an API creating a pure Dart class and annotating it with `@API` annotation. It tells Darter it must look at this class carefully. In this case, Darter will examine this class looking for route handlers, error handlers, versioning strategies, and many other things. The first thing Darter will look for is the `path` parameter. It's obligatory and in our example, it tells Darter to create the URI `http://yourdomain.com/beers`.
 
-Once you have this class created and properly annotated with `@API`, you can expose its methods through your API. To achieve this goal, you must create public methods and annotate them with one of the following annotations: `@GET`, `@POST`, `@PUT`, `@DELETE`, and `@PATCH`. In the example above, the method `get` handles any GET request made to the endpoint `http://yourdomain.com/beers`. Lets add a new method to this class:
+Once you have this class created and properly annotated with `@API`, you can expose its methods. To achieve this goal, you must create public methods and annotate them with one of the following annotations: `@GET`, `@POST`, `@PUT`, `@DELETE`, and `@PATCH`. In the example above, the method `get` handles any GET request made to the endpoint `http://yourdomain.com/beers`. Lets add a new method to this class:
 
 ```dart
  @GET(path: ':id')
