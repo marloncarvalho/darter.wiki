@@ -10,5 +10,12 @@ class BeerAPI {
                ..statusCode = 200
                ..body = "Hi!";
     }
+
+    @GET(':id')
+    Response get() {
+        return new Response()
+               ..statusCode = 200
+               ..entity = new MyEntity();
+    }
 }
 ```
