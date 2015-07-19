@@ -1,4 +1,4 @@
-Assume a request to this URI `http://yourdomain.com/beers/1/comments?author=name&tags=ipa`. How's it possible to  access all path and query parameters in this URI? Lets see it in action.
+Assume that a request has been made to this URI `http://yourdomain.com/beers/1/comments?author=name&tags=ipa`. How's it possible to  access all path and query parameters in this URI? Lets see it in action.
 
 ```dart
 @API(path: 'beers')
