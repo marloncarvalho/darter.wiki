@@ -1,7 +1,7 @@
-Darter is available as a Pub package at [Pub](http://pub.dartlang.org/). All you have to do is add Darter as a dependency in your project. But first, lets start creating our project:
+Darter is available as a Pub package at [Pub](http://pub.dartlang.org/). Lets create our first API!
 
-* Create a new directory named **mydarter**.
-* In this directory, create a file named pubspec.yaml and put the code above inside it.
+* Create a new directory named **myAPI**.
+* In this directory, create a file named pubspec.yaml and put the code below inside it.
 
 ```
 name: beer
@@ -42,6 +42,6 @@ main() {
 }
 ```
 
-We've just created our first API using Darter. Easy, right? Now we need to run our server and test if everything is going ok. In the command line, just type `dart main.dart`, open your favorite browser, and point it to the address `http://localhost:8080/beers`. You'll see a JSON Array containing two Strings.
+We've just created our first API using Darter. Easy, right? Now we need to run our server and test if everything is okay. In the command line, type `dart main.dart` then open your favorite browser and point it to the address `http://localhost:8080/beers`. You'll see a JSON Array containing two Strings. 
 
 Now, go the the [next page](https://github.com/marloncarvalho/darter/wiki/How-it-works) to understand what we've done here. 
