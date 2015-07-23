@@ -2,7 +2,7 @@ Medya Types define how a resource is represented. For example, if a POST request
 
 ```dart
 @API(path: 'beers')
-@MediaType(consume: MediaType.JSON, produce: MediaType.JSON)
+@MediaType(consumes: const [MediaType.JSON], produces: const [MediaType.JSON])
 class BeerAPI { }
 ```
 
